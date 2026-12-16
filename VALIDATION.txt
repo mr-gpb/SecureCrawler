@@ -1,0 +1,27 @@
+SECURECRAWLER 1.1 — VALIDATION RECORD
+
+Passed in the development environment:
+- Python compilation of the engine and the setup launcher.
+- Updated Windows BAT welcome/menu flow and clean exit.
+- Inherited private-environment setup design from 1.0 (actual isolated Python
+  environment creation previously verified; no global dependency altered).
+- Mocked Windows routing-table parsing with default and public route exclusion.
+- Cisco connected/static/dynamic route parser and LLDP detail parser.
+- Guided enterprise workflow using six distinct approved private network scopes
+  supplied by local interfaces, host routes, device routes and imported manifests.
+- Simulated failed routed subnet, preserved in the coverage matrix.
+- Imported endpoint CSV including an IPv6 address; IPv6/public networks were not
+  sent active probes. No automatic scope expansion to the Internet default route.
+- Declined authorization produced no discovery calls.
+- Combined separate observation realms with overlapping IPs and preserved unique
+  node identities without creating fictional cross-site relationships.
+- Spreadsheet-safe network/endpoint CSV evidence catalogs.
+- Synthetic unified topology, embedded JSON consistency, valid graph references
+  and JavaScript syntax checks for standalone and combined maps.
+
+All network discovery/SSH tests used synthetic or mocked data. Real device access,
+route visibility and authentication require validation in the authorized target
+organization. Bash execution remains unverified in this Windows sandbox; the
+Bash launcher is supplied for the user's authorized Linux/Bash system. No live
+network discovery, package installation, or credential authentication was
+performed as part of this revision's automated tests.

@@ -68,3 +68,8 @@ are welcome through GitHub Issues and Pull Requests.
 
 The software is provided for legitimate administrative,
 educational and cybersecurity research purposes.
+
+### Citation
+
+Burkul, G. (2026). *SecureCrawler: Network Discovery and IT Asset Visibility Toolkit*
+(Version 1.1.0) [Computer software]. Zenodo. [https://doi.org/YOUR_VERSION_DOI](https://doi.org/10.5281/zenodo.25272997)

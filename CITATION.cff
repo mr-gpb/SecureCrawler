@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite SecureCrawler if you use it in your work."
+title: "SecureCrawler: Network Discovery and IT Asset Visibility Toolkit"
+type: software
+authors:
+  - family-names: Burkul
+    given-names: Gopal
+version: 1.1.0
+url: "https://github.com/mr-gpb/SecureCrawler"
+keywords:
+  - cybersecurity
+  - network-discovery
+  - asset-inventory
+  - network-security
+  - security-research
